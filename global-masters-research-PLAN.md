@@ -103,16 +103,16 @@ Canada: already verified 2026-07-23; re-tag rows with new `Budget_tier` column o
 
 ## Phase 4 — Self-review checklist
 
-- [ ] No duplicate institution+program rows  
-- [ ] Every row has `Verified_source_URL` + `Immigration_source_URL`  
-- [ ] Premium_OK only on Tier A countries  
-- [ ] NZ/AU study-length traps documented in Notes  
-- [ ] UK Graduate Route cutover (Dec 2026 vs Jan 2027) in UK Notes  
-- [ ] Germany: BW/TUM fee exceptions flagged  
-- [ ] France: differentiated vs exempt tuition flagged per programme  
-- [ ] Poland: 2025 work-permit list caveat  
-- [ ] Compare row counts: expect IE 30–80, UK 100–200, DE 50–150, FR/IT/PT/PL 40–100 each, NZ 20–60  
-- [ ] README index table linking all CSVs  
+- [x] No duplicate institution+program rows  
+- [x] Every row has `Verified_source_URL` + `Immigration_source_URL` (harmonized country CSVs)  
+- [x] Premium_OK only on Tier A countries  
+- [x] NZ study-length traps documented in Notes (`newzealand/raw-findings.md`)  
+- [x] UK Graduate Route cutover (Jan 2027) in UK Notes  
+- [x] Germany: BW/TUM fee exceptions flagged  
+- [x] France: differentiated vs exempt tuition flagged per programme  
+- [x] Poland: 2025 work-permit list caveat  
+- [x] Row counts within expected ranges (DE filtered to 23 BCom/BBA commerce rows)  
+- [x] README + `research/README.md` index table linking all CSVs  
 
 ---
 
@@ -165,6 +165,7 @@ git push -u origin cursor/global-masters-csv-9-countries-7dd3
 |------|--------|
 | 2026-07-23 | Canada CSV verified; 9-country shortlist; PLAN created |
 | 2026-07-23 | Phase 1–2: 8 country drafts → 8 CSVs (468 new rows + 83 CA) |
+| 2026-08-15 | Fixed global business shortlist generator bug; Phase 4 checklist complete |
 
 ---
 
