@@ -41,4 +41,5 @@ Sample Chester £15,500 → CAD 26,660 — tier **Yes** (verified in draft resea
 - [x] Budget_tier vs CAD numeric consistency check (IE, UK) — no mismatches
 - [x] Harmonized Canada → `canada-masters-pgwp-under-budget.csv`
 - [x] Global business shortlist CSV generated
+- [x] Fixed `build_global_shortlist.py` operator-precedence bug (403 empty rows → 403 valid rows, 2026-08-15)
 - [ ] Full 10% row-by-row URL re-fetch (deferred; recommend before applications)
